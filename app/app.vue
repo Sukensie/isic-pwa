@@ -34,6 +34,6 @@ body {
   position: fixed;
   width: 100vw;
   height: 100vh;
-  margin-top: calc(1em + 50px);
+  margin-top: calc(1em + 35px);
 }
 </style>
